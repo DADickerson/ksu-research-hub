@@ -1,0 +1,1472 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "{{page:index}}",
+            "image": {
+                "$img": "images/logo.svg",
+                "alt": "Kennesaw State University"
+            },
+            "link": {
+                "$link": {
+                    "title": "See what KSU is discovering",
+                    "url": "{{page:index}}#stories"
+                }
+            }
+        },
+        "footer": {
+            "link_url": "https://www.kennesaw.edu",
+            "image": {
+                "$img": "images/logo.svg",
+                "alt": "Kennesaw State University"
+            },
+            "items": [
+                {
+                    "link_url": "https://www.facebook.com/KennesawStateUniversity",
+                    "uk_icon": "icon: facebook",
+                    "aria_label": "Facebook"
+                },
+                {
+                    "link_url": "https://twitter.com/kennesawstate",
+                    "uk_icon": "icon: x",
+                    "aria_label": "X (Twitter)"
+                }
+            ],
+            "items_2": [
+                {
+                    "link_url": "https://www.linkedin.com/company/kennesaw-state-university",
+                    "uk_icon": "icon: linkedin",
+                    "aria_label": "LinkedIn"
+                },
+                {
+                    "link_url": "https://instagram.com/kennesawstateuniversity",
+                    "uk_icon": "icon: instagram",
+                    "aria_label": "Instagram"
+                }
+            ],
+            "items_3": [
+                {
+                    "link_url": "https://www.youtube.com/user/KennesawStatenow"
+                }
+            ],
+            "text": "2026",
+            "text_2": "Kennesaw State University. All Rights Reserved.",
+            "items_4": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Privacy Statement",
+                            "url": "https://www.kennesaw.edu/privacy-statement.php"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Accreditation",
+                            "url": "https://www.kennesaw.edu/accreditation.php"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Emergency Information",
+                            "url": "https://www.kennesaw.edu/emergency/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Report a Concern",
+                            "url": "https://www.kennesaw.edu/concern/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Feedback",
+                            "url": "https://www.kennesaw.edu/feedback.php"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Open Records",
+                            "url": "https://legal.kennesaw.edu/open_records_requests.php"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Human Trafficking Notice",
+                            "url": "https://gbi.georgia.gov/human-trafficking-notice"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Text Only",
+                            "url": "https://assistive.usablenet.com/tt/www.kennesaw.edu/"
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "See how Kennesaw State University programs and research are improving lives.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "home",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero",
+                    "image": {
+                        "$img": "images/hero01.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Making a World of Difference",
+                    "text": "KSU is producing leaders and changing lives through research.",
+                    "link": {
+                        "$link": {
+                            "title": "See what KSU is discovering",
+                            "url": "#stories"
+                        }
+                    },
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/hero04.jpg",
+                                "alt": ""
+                            },
+                            "heading": "Leading the Way in AI",
+                            "text": "From academic firsts to groundbreaking research.",
+                            "link": {
+                                "$link": {
+                                    "title": "Take a Look",
+                                    "url": "{{page:launches-masters-in-ai}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/hero02.jpg",
+                                "alt": ""
+                            },
+                            "heading": "Nation&rsquo;s First Doctors of Data",
+                            "text": "Students learn how big data will influence the future.",
+                            "link": {
+                                "$link": {
+                                    "title": "Read the Story",
+                                    "url": "{{page:phd-data-science-analytics}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/hero03.jpg",
+                                "alt": ""
+                            },
+                            "heading": "An MBA Program Second to None",
+                            "text": "Ranked #1 in Georgia (#3 nationally).",
+                            "link": {
+                                "$link": {
+                                    "title": "Read the Story",
+                                    "url": "{{page:leading-emba}}"
+                                }
+                            }
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Leading the Way in AI",
+                                    "url": "#"
+                                }
+                            },
+                            "uk_slideshow_item": "1",
+                            "text": "At KSU, AI doesn&rsquo;t just live in labs or classrooms&mdash;it&rsquo;s out in the world, detecting cancer earlier, teaching algorithms to dance, and training the next generation of AI leaders.",
+                            "sub_buttons": [
+                                {
+                                    "link": {
+                                        "$link": {
+                                            "title": "Explore the KSU Impact",
+                                            "url": "{{page:launches-masters-in-ai}}"
+                                        }
+                                    },
+                                    "css_class": "uk-button uk-button-primary uk-visible@m"
+                                },
+                                {
+                                    "link": {
+                                        "$link": {
+                                            "title": "Learn More",
+                                            "url": "{{page:launches-masters-in-ai}}"
+                                        }
+                                    },
+                                    "css_class": "uk-button uk-button-primary uk-hidden@m"
+                                }
+                            ]
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Nation’s First Doctors of Data",
+                                    "url": "#"
+                                }
+                            },
+                            "uk_slideshow_item": "2",
+                            "text": "With the nation&rsquo;s first Ph.D. path in Data Science and Analytics, students learn how big data will influence the future.",
+                            "sub_buttons": [
+                                {
+                                    "link": {
+                                        "$link": {
+                                            "title": "Explore the KSU Impact",
+                                            "url": "{{page:phd-data-science-analytics}}"
+                                        }
+                                    },
+                                    "css_class": "uk-button uk-button-primary uk-visible@m"
+                                },
+                                {
+                                    "link": {
+                                        "$link": {
+                                            "title": "Learn More",
+                                            "url": "{{page:phd-data-science-analytics}}"
+                                        }
+                                    },
+                                    "css_class": "uk-button uk-button-primary uk-hidden@m"
+                                }
+                            ]
+                        }
+                    ],
+                    "link_2": {
+                        "$link": {
+                            "title": "An MBA Program Second to None",
+                            "url": "#"
+                        }
+                    },
+                    "text_2": "Our Executive MBA program helps professionals achieve real-world success.",
+                    "buttons": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Explore the KSU Impact",
+                                    "url": "{{page:leading-emba}}"
+                                }
+                            },
+                            "css_class": "uk-button uk-button-primary uk-visible@m"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:leading-emba}}"
+                                }
+                            },
+                            "css_class": "uk-button uk-button-primary uk-hidden@m"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "intro",
+                    "heading": "Producing Leaders and Changing Lives Through Research",
+                    "text": "<p>From the classrooms to the labs, Kennesaw State University is powering the capital of the South. Our two campuses located just outside of Atlanta offer highly ranked and groundbreaking degrees. And our researchers are making breakthroughs in the fields of medicine, technology, AI and more. Read the stories below to see how KSU&rsquo;s programs and research are improving lives.</p>",
+                    "cards": [
+                        {
+                            "image": {
+                                "$img": "images/stories/ai-thumb.jpg",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1 uk-flex-first@s",
+                            "heading": "First Masters in AI Officially Launched",
+                            "text": "Artificial intelligence is no longer just a buzzword&mdash;it&rsquo;s transforming industries. KSU is meeting this demand with its newly launched Masters in Artificial Intelligence program. With 51 students enrolled in its inaugural semester, the program&rsquo;s rapid success underscores KSU&rsquo;s reputation for excellence and its commitment to workforce-ready education.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:launches-masters-in-ai}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/breast-cancer-thumb.png",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1",
+                            "heading": "Detecting Breast Cancer Faster, Thanks to AI",
+                            "text": "Breast cancer claims the lives of thousands of women in the U.S. each year, but research from KSU alumna Dr. Linglin Zhang offers hope. With her Ph.D. in Data Science and Analytics, Dr. Zhang employs AI to detect abnormalities faster and more accurately, paving the way for earlier, life-saving treatments.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:early-detection-breast-cancer}}"
+                                }
+                            }
+                        }
+                    ],
+                    "cards_2": [
+                        {
+                            "image": {
+                                "$img": "images/stories/rhythm-thumb.jpg",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1 uk-flex-first@s",
+                            "heading": "How KSU Puts the Rhythm in Algorithm",
+                            "text": "KSU is no stranger to innovation, but LuminAI takes it a step further. This three-year project has achieved a world&rsquo;s first: an improvisational dance between humans and AI. By blending art and technology, KSU researchers are redefining how AI interacts with human creativity in the real world.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:worlds-first-human-ai-dance}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/emba-thumb.jpg",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1",
+                            "heading": "An MBA Program Second to None",
+                            "text": "Ranked #1 in Georgia (#3 nationally), our Executive MBA program helps professionals achieve real-world success.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:leading-emba}}"
+                                }
+                            }
+                        }
+                    ],
+                    "cards_3": [
+                        {
+                            "image": {
+                                "$img": "images/stories/glucocheck-thumb.jpg",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1 uk-flex-first@s",
+                            "heading": "Measuring Blood Sugar Bloodlessly",
+                            "text": "GlucoCheck, a non-invasive glucometer developed by KSU researchers, uses light, not blood, to check sugars.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:glucocheck-light-check-blood-sugar}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/data-thumb.jpg",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1",
+                            "heading": "Nation&rsquo;s First Doctors of Data",
+                            "text": "With the nation&rsquo;s first Ph.D. path in Data Science and Analytics, students learn how big data will influence the future.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:phd-data-science-analytics}}"
+                                }
+                            }
+                        }
+                    ],
+                    "cards_4": [
+                        {
+                            "image": {
+                                "$img": "images/stories/economic-thumb.jpg",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1 uk-flex-first@s",
+                            "heading": "KSU&rsquo;s Economic Impact",
+                            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:economic-impact}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/mushrooms-thumb.jpg",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1",
+                            "heading": "Growing Mushrooms",
+                            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:growing-mushrooms}}"
+                                }
+                            }
+                        }
+                    ],
+                    "cards_5": [
+                        {
+                            "image": {
+                                "$img": "images/stories/mars-thumb.jpg",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1 uk-flex-first@s",
+                            "heading": "Mars Rover",
+                            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:mars-rover}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/videogame-thumb.png",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1",
+                            "heading": "Video Game Research",
+                            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:video-game}}"
+                                }
+                            }
+                        }
+                    ],
+                    "cards_6": [
+                        {
+                            "image": {
+                                "$img": "images/stories/bioglass-thumb.png",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1 uk-flex-first@s",
+                            "heading": "Bioglass",
+                            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:bioglass}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/fitness-thumb.png",
+                                "alt": ""
+                            },
+                            "css_class": "uk-width-1-1",
+                            "heading": "Fitness App",
+                            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                            "link": {
+                                "$link": {
+                                    "title": "Learn More",
+                                    "url": "{{page:fitness-app}}"
+                                }
+                            }
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/stories/nursing-thumb.png",
+                        "alt": ""
+                    },
+                    "heading_2": "Nursing",
+                    "text_2": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                    "link": {
+                        "$link": {
+                            "title": "Learn More",
+                            "url": "{{page:nursing}}"
+                        }
+                    },
+                    "link_url": "#",
+                    "link_url_2": "#"
+                }
+            ]
+        },
+        "404": {
+            "title": "Page Not Found",
+            "slug": "page-not-found",
+            "type": "page",
+            "excerpt": "The page you were looking for could not be found at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "content",
+                    "heading": "Page Not Found",
+                    "text": "<p>Sorry, the page you were trying to reach does not exist.</p> <p><a href=\"{{page:index}}\" class=\"uk-button uk-button-secondary\">Return Home</a></p>"
+                }
+            ]
+        },
+        "bioglass": {
+            "title": "Bioglass",
+            "slug": "bioglass",
+            "type": "post",
+            "excerpt": "Bioglass: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/bioglass-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Bioglass",
+                    "text": "Lorem ipsum dolor sit amet."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/bioglass-interior.png",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/fitness-thumb.png",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:fitness-app}}",
+                            "aria_label": "Fitness App",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:fitness-app}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Fitness App",
+                                    "url": "{{page:fitness-app}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/nursing-thumb.png",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:nursing}}",
+                            "aria_label": "Nursing",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:nursing}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Nursing",
+                                    "url": "{{page:nursing}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "early-detection-breast-cancer": {
+            "title": "Detecting Breast Cancer Faster, Thanks to AI",
+            "slug": "early-detection-breast-cancer",
+            "type": "post",
+            "excerpt": "Detecting Breast Cancer Faster, Thanks to AI: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/breast-cancer-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Detecting Breast Cancer Faster, Thanks to AI",
+                    "text": "Research from KSU alumna Dr. Linglin Zhang offers hope for earlier, life-saving treatment."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "Breast cancer claims the lives of thousands of women in the U.S. each year, but research from KSU alumna Dr. Linglin Zhang offers hope. With her Ph.D. in Data Science and Analytics, Dr. Zhang employs AI to detect abnormalities faster and more accurately, paving the way for earlier, life-saving treatments.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/breast-cancer-interior.png",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/rhythm-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:worlds-first-human-ai-dance}}",
+                            "aria_label": "How KSU Puts the Rhythm in Algorithm",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:worlds-first-human-ai-dance}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "How KSU Puts the Rhythm in Algorithm",
+                                    "url": "{{page:worlds-first-human-ai-dance}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/emba-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:leading-emba}}",
+                            "aria_label": "An MBA Program Second to None",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:leading-emba}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "An MBA Program Second to None",
+                                    "url": "{{page:leading-emba}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "economic-impact": {
+            "title": "KSU's Economic Impact",
+            "slug": "economic-impact",
+            "type": "post",
+            "excerpt": "KSU's Economic Impact: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/economic-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "KSU&rsquo;s Economic Impact",
+                    "text": "Lorem ipsum dolor sit amet."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/economic-interior.jpg",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/mushrooms-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:growing-mushrooms}}",
+                            "aria_label": "Growing Mushrooms",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:growing-mushrooms}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Growing Mushrooms",
+                                    "url": "{{page:growing-mushrooms}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/mars-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:mars-rover}}",
+                            "aria_label": "Mars Rover",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:mars-rover}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Mars Rover",
+                                    "url": "{{page:mars-rover}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "fitness-app": {
+            "title": "Fitness App",
+            "slug": "fitness-app",
+            "type": "post",
+            "excerpt": "Fitness App: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/fitness-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Fitness App",
+                    "text": "Lorem ipsum dolor sit amet."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/fitness-interior.png",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/nursing-thumb.png",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:nursing}}",
+                            "aria_label": "Nursing",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:nursing}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Nursing",
+                                    "url": "{{page:nursing}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/ai-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:launches-masters-in-ai}}",
+                            "aria_label": "First Masters in AI Officially Launched",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:launches-masters-in-ai}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "First Masters in AI Officially Launched",
+                                    "url": "{{page:launches-masters-in-ai}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "glucocheck-light-check-blood-sugar": {
+            "title": "Measuring Blood Sugar Bloodlessly",
+            "slug": "glucocheck-light-check-blood-sugar",
+            "type": "post",
+            "excerpt": "Measuring Blood Sugar Bloodlessly: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/glucocheck-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Measuring Blood Sugar Bloodlessly",
+                    "text": "Managing diabetes at light speed."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "GlucoCheck, a non-invasive glucometer developed by KSU researchers, uses light, not blood, to check sugars.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/glucocheck-interior.jpg",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/data-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:phd-data-science-analytics}}",
+                            "aria_label": "Nation’s First Doctors of Data",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:phd-data-science-analytics}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Nation’s First Doctors of Data",
+                                    "url": "{{page:phd-data-science-analytics}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/economic-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:economic-impact}}",
+                            "aria_label": "KSU’s Economic Impact",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:economic-impact}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "KSU’s Economic Impact",
+                                    "url": "{{page:economic-impact}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "growing-mushrooms": {
+            "title": "Growing Mushrooms",
+            "slug": "growing-mushrooms",
+            "type": "post",
+            "excerpt": "Growing Mushrooms: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/mushrooms-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Growing Mushrooms",
+                    "text": "Lorem ipsum dolor sit amet."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/mushrooms-interior.jpg",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/mars-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:mars-rover}}",
+                            "aria_label": "Mars Rover",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:mars-rover}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Mars Rover",
+                                    "url": "{{page:mars-rover}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/videogame-thumb.png",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:video-game}}",
+                            "aria_label": "Video Game Research",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:video-game}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Video Game Research",
+                                    "url": "{{page:video-game}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "launches-masters-in-ai": {
+            "title": "First Masters in AI Officially Launched",
+            "slug": "launches-masters-in-ai",
+            "type": "post",
+            "excerpt": "First Masters in AI Officially Launched: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/ai-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "First Masters in AI Officially Launched",
+                    "text": "Artificial intelligence is no longer just a buzzword&mdash;it&rsquo;s transforming industries."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "Artificial intelligence is no longer just a buzzword&mdash;it&rsquo;s transforming industries. KSU is meeting this demand with its newly launched Masters in Artificial Intelligence program. With 51 students enrolled in its inaugural semester, the program&rsquo;s rapid success underscores KSU&rsquo;s reputation for excellence and its commitment to workforce-ready education.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/ai-interior.jpg",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/breast-cancer-thumb.png",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:early-detection-breast-cancer}}",
+                            "aria_label": "Detecting Breast Cancer Faster, Thanks to AI",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:early-detection-breast-cancer}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Detecting Breast Cancer Faster, Thanks to AI",
+                                    "url": "{{page:early-detection-breast-cancer}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/rhythm-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:worlds-first-human-ai-dance}}",
+                            "aria_label": "How KSU Puts the Rhythm in Algorithm",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:worlds-first-human-ai-dance}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "How KSU Puts the Rhythm in Algorithm",
+                                    "url": "{{page:worlds-first-human-ai-dance}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "leading-emba": {
+            "title": "An MBA Program Second to None",
+            "slug": "leading-emba",
+            "type": "post",
+            "excerpt": "An MBA Program Second to None: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/emba-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "An MBA Program Second to None",
+                    "text": "Ranked #1 in Georgia (#3 nationally), our Executive MBA program helps professionals achieve real-world success."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "Ranked #1 in Georgia (#3 nationally), our Executive MBA program helps professionals achieve real-world success.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/emba-interior.jpg",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/glucocheck-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:glucocheck-light-check-blood-sugar}}",
+                            "aria_label": "Measuring Blood Sugar Bloodlessly",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:glucocheck-light-check-blood-sugar}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Measuring Blood Sugar Bloodlessly",
+                                    "url": "{{page:glucocheck-light-check-blood-sugar}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/data-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:phd-data-science-analytics}}",
+                            "aria_label": "Nation’s First Doctors of Data",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:phd-data-science-analytics}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Nation’s First Doctors of Data",
+                                    "url": "{{page:phd-data-science-analytics}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "mars-rover": {
+            "title": "Mars Rover",
+            "slug": "mars-rover",
+            "type": "post",
+            "excerpt": "Mars Rover: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/mars-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Mars Rover",
+                    "text": "Lorem ipsum dolor sit amet."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/mars-interior.jpg",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/videogame-thumb.png",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:video-game}}",
+                            "aria_label": "Video Game Research",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:video-game}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Video Game Research",
+                                    "url": "{{page:video-game}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/bioglass-thumb.png",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:bioglass}}",
+                            "aria_label": "Bioglass",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:bioglass}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Bioglass",
+                                    "url": "{{page:bioglass}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "nursing": {
+            "title": "Nursing",
+            "slug": "nursing",
+            "type": "post",
+            "excerpt": "Nursing: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/nursing-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Nursing",
+                    "text": "Lorem ipsum dolor sit amet."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/nursing-interior.png",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/ai-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:launches-masters-in-ai}}",
+                            "aria_label": "First Masters in AI Officially Launched",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:launches-masters-in-ai}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "First Masters in AI Officially Launched",
+                                    "url": "{{page:launches-masters-in-ai}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/breast-cancer-thumb.png",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:early-detection-breast-cancer}}",
+                            "aria_label": "Detecting Breast Cancer Faster, Thanks to AI",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:early-detection-breast-cancer}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Detecting Breast Cancer Faster, Thanks to AI",
+                                    "url": "{{page:early-detection-breast-cancer}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "phd-data-science-analytics": {
+            "title": "Nation's First Doctors of Data",
+            "slug": "phd-data-science-analytics",
+            "type": "post",
+            "excerpt": "Nation's First Doctors of Data: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/data-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Nation&rsquo;s First Doctors of Data",
+                    "text": "Students learn how big data will influence the future."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "With the nation&rsquo;s first Ph.D. path in Data Science and Analytics, students learn how big data will influence the future.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/data-interior.jpg",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/economic-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:economic-impact}}",
+                            "aria_label": "KSU’s Economic Impact",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:economic-impact}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "KSU’s Economic Impact",
+                                    "url": "{{page:economic-impact}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/mushrooms-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:growing-mushrooms}}",
+                            "aria_label": "Growing Mushrooms",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:growing-mushrooms}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Growing Mushrooms",
+                                    "url": "{{page:growing-mushrooms}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "video-game": {
+            "title": "Video Game Research",
+            "slug": "video-game",
+            "type": "post",
+            "excerpt": "Video Game Research: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/videogame-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Video Game Research",
+                    "text": "Lorem ipsum dolor sit amet."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/videogame-interior.png",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/bioglass-thumb.png",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:bioglass}}",
+                            "aria_label": "Bioglass",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:bioglass}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Bioglass",
+                                    "url": "{{page:bioglass}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/fitness-thumb.png",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:fitness-app}}",
+                            "aria_label": "Fitness App",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:fitness-app}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Fitness App",
+                                    "url": "{{page:fitness-app}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "worlds-first-human-ai-dance": {
+            "title": "How KSU Puts the Rhythm in Algorithm",
+            "slug": "worlds-first-human-ai-dance",
+            "type": "post",
+            "excerpt": "How KSU Puts the Rhythm in Algorithm: a story about research, programs and innovation at Kennesaw State University.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "single",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_2",
+                    "image": {
+                        "$img": "images/stories/rhythm-hero.jpg",
+                        "alt": ""
+                    },
+                    "heading": "How KSU Puts the Rhythm in Algorithm",
+                    "text": "LuminAI achieved a world&rsquo;s first: an improvisational dance between humans and AI."
+                },
+                {
+                    "acf_fc_layout": "content_2",
+                    "text": "KSU is no stranger to innovation, but LuminAI takes it a step further. This three-year project has achieved a world&rsquo;s first: an improvisational dance between humans and AI. By blending art and technology, KSU researchers are redefining how AI interacts with human creativity in the real world.",
+                    "text_2": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>",
+                    "image": {
+                        "$img": "images/stories/rhythm-interior.jpg",
+                        "alt": ""
+                    },
+                    "text_3": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>",
+                    "text_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>",
+                    "name": "[Name, Title]",
+                    "text_5": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>",
+                    "link_url": "{{page:index}}#stories",
+                    "text_6": "Back to all stories"
+                },
+                {
+                    "acf_fc_layout": "related",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/stories/emba-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:leading-emba}}",
+                            "aria_label": "An MBA Program Second to None",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:leading-emba}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "An MBA Program Second to None",
+                                    "url": "{{page:leading-emba}}"
+                                }
+                            }
+                        },
+                        {
+                            "image": {
+                                "$img": "images/stories/glucocheck-thumb.jpg",
+                                "alt": ""
+                            },
+                            "link_url": "{{page:glucocheck-light-check-blood-sugar}}",
+                            "aria_label": "Measuring Blood Sugar Bloodlessly",
+                            "heading": "Related Topic",
+                            "link_url_2": "{{page:glucocheck-light-check-blood-sugar}}",
+                            "text": "Read More",
+                            "link": {
+                                "$link": {
+                                    "title": "Measuring Blood Sugar Bloodlessly",
+                                    "url": "{{page:glucocheck-light-check-blood-sugar}}"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}
